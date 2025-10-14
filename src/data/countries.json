@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "name": "United States",
+    "population": 331000000,
+    "infected": 0,
+    "dead": 0,
+    "climate": "temperate",
+    "healthcare": "developed",
+    "borders": [2, 3]
+  },
+  {
+    "id": 2,
+    "name": "Canada",
+    "population": 38000000,
+    "infected": 0,
+    "dead": 0,
+    "climate": "cold",
+    "healthcare": "developed",
+    "borders": [1]
+  },
+  {
+    "id": 3,
+    "name": "Mexico",
+    "population": 128000000,
+    "infected": 0,
+    "dead": 0,
+    "climate": "hot",
+    "healthcare": "developing",
+    "borders": [1]
+  }
+]
